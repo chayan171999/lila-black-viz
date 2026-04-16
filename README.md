@@ -2,7 +2,7 @@
 
 A web-based analytics tool for LILA Games' Level Design team to explore player behavior across maps in LILA BLACK (an extraction shooter). Built as part of the APM Written Test.
 
-**Live Demo:** _[Add Netlify URL after deploy]_
+**Live Demo:** _https://lilaassignment.netlify.app/_
 
 ---
 
