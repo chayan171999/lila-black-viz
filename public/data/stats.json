@@ -1,0 +1,28 @@
+{
+  "total_matches": 796,
+  "total_events": 89104,
+  "total_humans": 245,
+  "total_bots": 94,
+  "maps": {
+    "AmbroseValley": 61013,
+    "GrandRift": 6853,
+    "Lockdown": 21238
+  },
+  "days": [
+    "February_10",
+    "February_11",
+    "February_12",
+    "February_13",
+    "February_14"
+  ],
+  "event_counts": {
+    "Position": 51347,
+    "BotPosition": 21712,
+    "Loot": 12885,
+    "BotKill": 2415,
+    "BotKilled": 700,
+    "KilledByStorm": 39,
+    "Kill": 3,
+    "Killed": 3
+  }
+}
